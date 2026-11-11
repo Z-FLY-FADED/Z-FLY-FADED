@@ -1,6 +1,6 @@
 <img src="assets/profile-banner.webp" width="1440" alt="Hello, I’m Faded · @Z-FLY-FADED">
 
-我在上海，做机械设计、仿真分析和软件开发。
+我做机械设计和仿真分析，也开发软件工具。这里记录工程项目从构想到验证的过程。
 
 **[查看工程作品集 ↗](https://z-fly-faded.github.io/portfolio/)** · [浏览公开仓库](https://github.com/Z-FLY-FADED?tab=repositories)
 
